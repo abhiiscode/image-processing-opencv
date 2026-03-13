@@ -1,0 +1,12 @@
+__pycache__/ 
+*.pyc 
+.env 
+venv/
+*.pyc
+env/
+.venv/
+.idea/
+*.jpg
+*.jpeg
+*.png
+*.bmp
